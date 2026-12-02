@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Telegram notification channel yet. `go-telegram/bot` could send the messages from a package channel.",
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/telegram",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/telegram",
+            "notes": "Notification channel for Laravel for Go with inline buttons, photos, documents and webhooks. The core module works in any Go app.",
             "alternatives": [
                 {
                     "name": "github.com/go-telegram/bot",
