@@ -7,9 +7,15 @@
     "ports": {
         "go": {
             "status": "ported",
-            "name": "github.com/microcosm-cc/bluemonday",
-            "url": "https://github.com/microcosm-cc/bluemonday",
-            "notes": "Equivalent, not a Laravel package. An allowlist HTML sanitizer."
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/purifier",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/purifier",
+            "notes": "A Laravel for Go package with named cleaning profiles, a view function, input middleware and a validation rule. Built on bluemonday. No AutoFormat or custom HTML definitions.",
+            "alternatives": [
+                {
+                    "name": "github.com/microcosm-cc/bluemonday",
+                    "url": "https://github.com/microcosm-cc/bluemonday"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

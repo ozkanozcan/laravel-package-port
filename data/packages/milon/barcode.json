@@ -7,9 +7,15 @@
     "ports": {
         "go": {
             "status": "ported",
-            "name": "github.com/boombuler/barcode",
-            "url": "https://github.com/boombuler/barcode",
-            "notes": "Equivalent, not a Laravel package."
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/barcode",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/barcode",
+            "notes": "A Laravel for Go package with 22 barcode types as SVG, PNG and HTML, view functions, responses and a validation rule. Built on boombuler/barcode. Some 1D types such as UPC-E, MSI and the postal codes are missing.",
+            "alternatives": [
+                {
+                    "name": "github.com/boombuler/barcode",
+                    "url": "https://github.com/boombuler/barcode"
+                }
+            ]
         },
         "rust": {
             "status": "ported",
