@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet."
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/breadcrumbs",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/breadcrumbs",
+            "notes": "Named breadcrumb definitions with parents, bound to route names, shared as an Inertia prop or rendered in views, with JSON-LD output."
         },
         "rust": {
             "status": "ported",

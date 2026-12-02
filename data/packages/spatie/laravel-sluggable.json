@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "Partly covered: `str.Slug` makes slugs, but nothing generates unique slugs on models automatically."
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/slug",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/slug",
+            "notes": "Generates unique slugs on models from the Creating and Updating hooks, with Turkish-aware transliteration. The core module works in any Go app."
         },
         "rust": {
             "status": "ported",

@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "Built-in SMS only supports Telnyx. Twilio's official Go SDK could back a package channel.",
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/twilio",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/twilio",
+            "notes": "Twilio notification channels for SMS, MMS and calls, with webhook signature validation. The core module works in any Go app.",
             "alternatives": [
                 {
                     "name": "github.com/twilio/twilio-go",
