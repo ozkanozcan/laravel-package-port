@@ -6,10 +6,18 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/boombuler/barcode",
-            "url": "https://github.com/boombuler/barcode",
-            "notes": "Equivalent, not a Laravel package."
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/boombuler/barcode` is a general-purpose library, not a Laravel package.",
+            "alternatives": [
+                {
+                    "name": "github.com/boombuler/barcode",
+                    "url": "https://github.com/boombuler/barcode"
+                },
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/barcode",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/barcode"
+                }
+            ]
         },
         "rust": {
             "status": "needs-port",

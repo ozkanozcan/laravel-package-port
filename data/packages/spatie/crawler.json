@@ -7,9 +7,16 @@
     "ports": {
         "go": {
             "status": "ported",
-            "name": "github.com/gocolly/colly/v2",
-            "url": "https://github.com/gocolly/colly",
-            "notes": "Equivalent, not a Laravel package."
+            "name": "github.com/spatie/crawler-go",
+            "url": "https://github.com/spatie/crawler-go",
+            "official": true,
+            "notes": "Spatie's official Go port.",
+            "alternatives": [
+                {
+                    "name": "github.com/gocolly/colly/v2",
+                    "url": "https://github.com/gocolly/colly"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

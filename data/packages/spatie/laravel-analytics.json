@@ -7,9 +7,16 @@
     "ports": {
         "go": {
             "status": "ported",
-            "name": "google.golang.org/api/analyticsdata/v1beta",
-            "url": "https://github.com/googleapis/google-api-go-client/tree/main/analyticsdata/v1beta",
-            "notes": "Equivalent, not a Laravel package. Google's generated client for the GA4 Data API."
+            "name": "github.com/spatie/laravel-analytics-go",
+            "url": "https://github.com/spatie/laravel-analytics-go",
+            "official": true,
+            "notes": "Spatie's official Go port.",
+            "alternatives": [
+                {
+                    "name": "google.golang.org/api/analyticsdata/v1beta",
+                    "url": "https://github.com/googleapis/google-api-go-client/tree/main/analyticsdata/v1beta"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

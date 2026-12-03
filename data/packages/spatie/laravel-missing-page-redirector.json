@@ -7,9 +7,16 @@
     "ports": {
         "go": {
             "status": "ported",
-            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/redirects",
-            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/redirects",
-            "notes": "Redirects missing pages from configured rules with route-style parameters, optional parameters, per-rule status codes and configurable trigger statuses."
+            "name": "github.com/spatie/laravel-missing-page-redirector-go",
+            "url": "https://github.com/spatie/laravel-missing-page-redirector-go",
+            "official": true,
+            "notes": "Spatie's official Go port.",
+            "alternatives": [
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/redirects",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/redirects"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

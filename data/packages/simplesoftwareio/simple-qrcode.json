@@ -6,10 +6,22 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/yeqown/go-qrcode/v2",
-            "url": "https://github.com/yeqown/go-qrcode",
-            "notes": "Equivalent, not a Laravel package."
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/yeqown/go-qrcode/v2` is a general-purpose library, not a Laravel package. `laravel-qrcode-go` ports linkxtr/laravel-qrcode, a separate simple-qrcode alternative.",
+            "alternatives": [
+                {
+                    "name": "github.com/yeqown/go-qrcode/v2",
+                    "url": "https://github.com/yeqown/go-qrcode"
+                },
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/qrcode",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/qrcode"
+                },
+                {
+                    "name": "github.com/Linkxtr/laravel-qrcode-go",
+                    "url": "https://github.com/Linkxtr/laravel-qrcode-go"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

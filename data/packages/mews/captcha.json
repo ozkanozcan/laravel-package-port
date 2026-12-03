@@ -6,10 +6,14 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/mojocn/base64Captcha",
-            "url": "https://github.com/mojocn/base64Captcha",
-            "notes": "Equivalent, not a Laravel package. Generates image CAPTCHAs; keeping the answer in the session is up to you."
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/mojocn/base64Captcha` is a general-purpose library, not a Laravel package. Generates image CAPTCHAs; keeping the answer in the session is up to you.",
+            "alternatives": [
+                {
+                    "name": "github.com/mojocn/base64Captcha",
+                    "url": "https://github.com/mojocn/base64Captcha"
+                }
+            ]
         },
         "rust": {
             "status": "needs-port",

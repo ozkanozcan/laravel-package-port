@@ -6,10 +6,22 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/casbin/casbin/v3",
-            "url": "https://github.com/apache/casbin",
-            "notes": "Equivalent, not a Laravel package. Casbin handles roles and permissions; storing them in your database needs one of its adapters."
+            "status": "needs-port",
+            "notes": "No direct port yet. github.com/spatie/laravel-permission-go covers roles and permissions, but not Laratrust's admin panel, ownership checks or its API.",
+            "alternatives": [
+                {
+                    "name": "github.com/spatie/laravel-permission-go",
+                    "url": "https://github.com/spatie/laravel-permission-go"
+                },
+                {
+                    "name": "github.com/kirchDev/laravel-go-pbac",
+                    "url": "https://github.com/kirchDev/laravel-go-pbac"
+                },
+                {
+                    "name": "github.com/casbin/casbin/v3",
+                    "url": "https://github.com/apache/casbin"
+                }
+            ]
         },
         "rust": {
             "status": "needs-port",

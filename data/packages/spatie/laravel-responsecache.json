@@ -6,8 +6,11 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "Partly covered: `CacheHeaders` lets browsers and CDNs cache responses, but nothing caches whole responses on the server."
+            "status": "ported",
+            "name": "github.com/spatie/laravel-responsecache-go",
+            "url": "https://github.com/spatie/laravel-responsecache-go",
+            "official": true,
+            "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",

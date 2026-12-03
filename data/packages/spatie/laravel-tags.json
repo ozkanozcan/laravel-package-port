@@ -6,8 +6,11 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet."
+            "status": "ported",
+            "name": "github.com/spatie/laravel-tags-go",
+            "url": "https://github.com/spatie/laravel-tags-go",
+            "official": true,
+            "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",

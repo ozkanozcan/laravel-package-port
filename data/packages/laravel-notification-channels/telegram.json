@@ -6,9 +6,15 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Telegram notification channel yet. `go-telegram/bot` could send the messages from a package channel.",
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-telegram-go",
+            "url": "https://github.com/orhan17/laravel-telegram-go",
+            "notes": "Port of the channel: text, keyboards, files, media groups, locations, venues, contacts, polls and dice. Early release (v0.x).",
             "alternatives": [
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/telegram",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/telegram"
+                },
                 {
                     "name": "github.com/go-telegram/bot",
                     "url": "https://github.com/go-telegram/bot"

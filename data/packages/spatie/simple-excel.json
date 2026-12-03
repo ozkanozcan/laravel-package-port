@@ -7,9 +7,16 @@
     "ports": {
         "go": {
             "status": "ported",
-            "name": "github.com/xuri/excelize/v2",
-            "url": "https://github.com/qax-os/excelize",
-            "notes": "Equivalent, not a Laravel package. Reads and writes Excel files; Go's `encoding/csv` covers CSV."
+            "name": "github.com/spatie/simple-excel-go",
+            "url": "https://github.com/spatie/simple-excel-go",
+            "official": true,
+            "notes": "Spatie's official Go port.",
+            "alternatives": [
+                {
+                    "name": "github.com/xuri/excelize/v2",
+                    "url": "https://github.com/qax-os/excelize"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

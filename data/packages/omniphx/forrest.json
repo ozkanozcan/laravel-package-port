@@ -6,10 +6,14 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/k-capehart/go-salesforce/v3",
-            "url": "https://github.com/k-capehart/go-salesforce",
-            "notes": "Equivalent, not a Laravel package. A young community SDK for Salesforce's REST APIs."
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/k-capehart/go-salesforce/v3` is a general-purpose library, not a Laravel package. A young community SDK for Salesforce's REST APIs.",
+            "alternatives": [
+                {
+                    "name": "github.com/k-capehart/go-salesforce/v3",
+                    "url": "https://github.com/k-capehart/go-salesforce"
+                }
+            ]
         },
         "rust": {
             "status": "needs-port",
