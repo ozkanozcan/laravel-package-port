@@ -7,9 +7,15 @@
     "ports": {
         "go": {
             "status": "ported",
-            "name": "github.com/yeqown/go-qrcode/v2",
-            "url": "https://github.com/yeqown/go-qrcode",
-            "notes": "Equivalent, not a Laravel package."
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/qrcode",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/qrcode",
+            "notes": "A Laravel for Go package with a fluent builder, SVG and PNG output, colors, logo merge, payload helpers, view functions and responses. Built on yeqown/go-qrcode. No EPS, gradients or eye styles.",
+            "alternatives": [
+                {
+                    "name": "github.com/yeqown/go-qrcode/v2",
+                    "url": "https://github.com/yeqown/go-qrcode"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

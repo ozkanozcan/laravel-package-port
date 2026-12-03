@@ -7,9 +7,15 @@
     "ports": {
         "go": {
             "status": "ported",
-            "name": "github.com/oschwald/geoip2-golang/v2",
-            "url": "https://github.com/oschwald/geoip2-golang",
-            "notes": "Equivalent, not a Laravel package. Reads MaxMind's GeoIP2 and GeoLite2 databases."
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/geoip",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/geoip",
+            "notes": "A Laravel for Go package with MaxMind database and HTTP API drivers, a fallback chain, caching and client IP resolution from the request. Built on geoip2-golang.",
+            "alternatives": [
+                {
+                    "name": "github.com/oschwald/geoip2-golang/v2",
+                    "url": "https://github.com/oschwald/geoip2-golang"
+                }
+            ]
         },
         "rust": {
             "status": "ported",
