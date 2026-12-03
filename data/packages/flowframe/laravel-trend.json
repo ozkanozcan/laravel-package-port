@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "The query builder has `WhereDate`/`WhereMonth` and `GroupBy`, but nothing fills in empty periods or builds trend series for you."
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/trend",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/trend",
+            "notes": "Per minute to per year; count, sum, average, min and max; empty periods filled with 0; SQLite, PostgreSQL and MySQL."
         },
         "rust": {
             "status": "ported",
