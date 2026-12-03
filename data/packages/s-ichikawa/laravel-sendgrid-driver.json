@@ -6,18 +6,12 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/sendgrid",
-            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/sendgrid",
-            "notes": "Equivalent package, not a direct port. Part of the OzSuite collection.",
+            "status": "needs-port",
+            "notes": "Laravel for Go has Resend and SES mailers but no SMTP or SendGrid mailer. The mail docs show how to write a transport, and `sendgrid-go` is SendGrid's official SDK.",
             "alternatives": [
                 {
                     "name": "github.com/sendgrid/sendgrid-go",
                     "url": "https://github.com/sendgrid/sendgrid-go"
-                },
-                {
-                    "name": "github.com/jeffersongoncalves/laravel-go-sendgrid",
-                    "url": "https://github.com/jeffersongoncalves/laravel-go-sendgrid"
                 }
             ]
         },
