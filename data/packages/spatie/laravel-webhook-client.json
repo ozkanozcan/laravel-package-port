@@ -13,10 +13,15 @@
             "status": "ported",
             "name": "spatie-laravel-webhook-client",
             "url": "https://github.com/spatie/laravel-webhook-client-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "laravel-webhook-client",
                     "url": "https://github.com/rivervo/laravel-webhook-client"
+                },
+                {
+                    "name": "laravel-rust-webhook-signatures",
+                    "url": "https://github.com/jeffersongoncalves/laravel-rust-webhook-signatures"
                 }
             ]
         }

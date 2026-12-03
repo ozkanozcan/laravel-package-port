@@ -14,7 +14,14 @@
         "rust": {
             "status": "ported",
             "name": "spatie-crawler",
-            "url": "https://github.com/spatie/rust-crawler"
+            "url": "https://github.com/spatie/rust-crawler",
+            "official": true,
+            "alternatives": [
+                {
+                    "name": "larascraper",
+                    "url": "https://github.com/edulazaro/larascraper-rust"
+                }
+            ]
         }
     }
 }

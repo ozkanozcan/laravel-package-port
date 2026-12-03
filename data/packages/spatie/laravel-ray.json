@@ -13,6 +13,7 @@
             "status": "ported",
             "name": "spatie-ray",
             "url": "https://github.com/spatie/ray-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "ray-rust",

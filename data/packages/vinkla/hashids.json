@@ -9,7 +9,7 @@
             "status": "ported",
             "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/hashids",
             "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/hashids",
-            "notes": "A pure Go Hashids implementation checked against the reference vectors, with named connections, a validation rule and route helpers."
+            "notes": "Equivalent package, not a direct port. Part of the OzSuite collection."
         },
         "rust": {
             "status": "ported",

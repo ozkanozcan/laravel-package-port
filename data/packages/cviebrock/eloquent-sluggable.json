@@ -9,7 +9,7 @@
             "status": "ported",
             "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/slug",
             "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/slug",
-            "notes": "Generates unique slugs on models from the Creating and Updating hooks, with scopes, reserved words and soft-delete awareness. The core module works in any Go app."
+            "notes": "Equivalent package, not a direct port. Part of the OzSuite collection."
         },
         "rust": {
             "status": "ported",

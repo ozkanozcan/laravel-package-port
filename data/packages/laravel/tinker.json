@@ -11,7 +11,13 @@
         },
         "rust": {
             "status": "not-applicable",
-            "notes": "Rust is compiled, so there is no runtime REPL for application code. Use console commands or tests instead."
+            "notes": "Rust is compiled, so there is no runtime REPL for application code. Use console commands or tests instead.",
+            "alternatives": [
+                {
+                    "name": "prybox",
+                    "url": "https://github.com/tevkert/prybox"
+                }
+            ]
         }
     }
 }

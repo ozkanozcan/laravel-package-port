@@ -16,8 +16,9 @@ Found (or built) a Rust or Go port of a package? Open its file in `data/packages
     "ports": {
         "rust": {
             "status": "ported",
-            "name": "laravel-permission-rs",
-            "url": "https://github.com/someone/laravel-permission-rs",
+            "name": "laravel-permission-rust",
+            "url": "https://github.com/spatie/laravel-permission-rust",
+            "official": true,
             "notes": "Roles and permissions; no wildcard permissions yet."
         },
         "go": {
@@ -29,6 +30,12 @@ Found (or built) a Rust or Go port of a package? Open its file in `data/packages
 ```
 
 Any language you leave out of `ports` shows as **Needs port**.
+
+### Official and community ports
+
+Set `"official": true` when the package's original author made the port: the same person or organization that owns the package's repository or Composer vendor (for example `spatie/laravel-csp-rust` for `spatie/laravel-csp`, or `barryvdh/go-laravel-debugbar` for `barryvdh/laravel-debugbar`). Leave it out for ports by anyone else, which the site labels as community ports (for example `rivervo/laravel-cashier`, a port of `laravel/cashier` that isn't by the Laravel team). Only `ported` and `in-progress` entries are labeled; both kinds count the same in every total.
+
+`official` works on entries under `alternatives` too.
 
 ### Statuses
 
@@ -42,20 +49,31 @@ Any language you leave out of `ports` shows as **Needs port**.
 
 ### More than one port
 
-If a package has several ports, make the original author's port (or the most complete one) the main entry and list the rest under `alternatives`:
+If a package has several ports, list the extras under `alternatives`. When the original author has a port, it is always the main entry, even if a community port is more complete. Otherwise, use the most complete port:
 
 ```json
 "rust": {
     "status": "ported",
     "name": "spatie-laravel-permission",
     "url": "https://github.com/spatie/laravel-permission-rust",
+    "official": true,
     "alternatives": [
         { "name": "laravel-permission", "url": "https://github.com/rivervo/laravel-permission" }
     ]
 }
 ```
 
-If a package isn't a direct port but covers the same need (e.g. a different QR code library), still mark it `ported` and say so in `notes`.
+Be picky about the main entry. It should be the original author's port, or a port that covers the vast majority (roughly 75% or more) of the package's features, including its Laravel integration. A package that is only similar, covers part of the package (one provider, one country, no Laravel integration), ports a different package, or is a general-purpose library goes under `alternatives` instead, even when there is no main entry. Keep the status as `needs-port` (or `built-in` / `not-applicable`) and explain the gap in `notes`:
+
+```json
+"go": {
+    "status": "needs-port",
+    "notes": "No Laravel port yet. `github.com/yeqown/go-qrcode/v2` is a general-purpose library, not a Laravel package.",
+    "alternatives": [
+        { "name": "github.com/yeqown/go-qrcode/v2", "url": "https://github.com/yeqown/go-qrcode" }
+    ]
+}
+```
 
 ## Adding a package
 

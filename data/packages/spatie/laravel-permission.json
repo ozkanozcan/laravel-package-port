@@ -15,10 +15,19 @@
             "status": "ported",
             "name": "spatie-laravel-permission",
             "url": "https://github.com/spatie/laravel-permission-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "laravel-permission",
                     "url": "https://github.com/rivervo/laravel-permission"
+                },
+                {
+                    "name": "laravel-permission-role-rust",
+                    "url": "https://github.com/seragasantri/laravel-permission-role-rust"
+                },
+                {
+                    "name": "permission-for-laravel-rust",
+                    "url": "https://github.com/swissrust/permission-for-laravel-rust"
                 }
             ]
         }

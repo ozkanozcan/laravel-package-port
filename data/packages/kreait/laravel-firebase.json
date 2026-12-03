@@ -13,8 +13,15 @@
         },
         "rust": {
             "status": "ported",
-            "name": "laravel-firebase",
-            "url": "https://github.com/rivervo/laravel-firebase"
+            "name": "laravel-rust-firebase",
+            "url": "https://github.com/indiafirstlab/laravel-rust-firebase",
+            "notes": "Modelled on laravel-firebase: Auth, Cloud Messaging, Firestore, Realtime Database, Storage, Remote Config and App Check, with multiple projects.",
+            "alternatives": [
+                {
+                    "name": "laravel-firebase",
+                    "url": "https://github.com/rivervo/laravel-firebase"
+                }
+            ]
         }
     }
 }
