@@ -7,9 +7,16 @@
     "ports": {
         "go": {
             "status": "ported",
-            "name": "github.com/ledongthuc/pdf",
-            "url": "https://github.com/ledongthuc/pdf",
-            "notes": "Equivalent, not a Laravel package. Extracts plain text in pure Go, without the pdftotext binary."
+            "name": "github.com/spatie/pdf-to-text-go",
+            "url": "https://github.com/spatie/pdf-to-text-go",
+            "official": true,
+            "notes": "Spatie's official Go port.",
+            "alternatives": [
+                {
+                    "name": "github.com/ledongthuc/pdf",
+                    "url": "https://github.com/ledongthuc/pdf"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

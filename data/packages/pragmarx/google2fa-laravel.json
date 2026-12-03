@@ -7,9 +7,14 @@
     "ports": {
         "go": {
             "status": "ported",
-            "name": "github.com/pquerna/otp",
-            "url": "https://github.com/pquerna/otp",
-            "notes": "Equivalent, not a Laravel package. Generates and checks TOTP codes and provisioning URLs."
+            "name": "laravel-google2fa-go",
+            "url": "https://github.com/orhan17/laravel-google2fa-go",
+            "alternatives": [
+                {
+                    "name": "github.com/pquerna/otp",
+                    "url": "https://github.com/pquerna/otp"
+                }
+            ]
         },
         "rust": {
             "status": "needs-port",
