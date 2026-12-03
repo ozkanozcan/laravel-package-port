@@ -13,7 +13,13 @@
         },
         "rust": {
             "status": "needs-port",
-            "notes": "georust's `geocoding` crate supports a few providers but hasn't had a release since 2022, and nothing integrates it with Laravel for Rust."
+            "notes": "No direct port yet. geocoder-for-laravel-rust geocodes with OpenStreetMap's Nominatim only, with caching and a rate-limit queue, but not other providers or chaining.",
+            "alternatives": [
+                {
+                    "name": "geocoder-for-laravel-rust",
+                    "url": "https://github.com/swissrust/geocoder-for-laravel-rust"
+                }
+            ]
         }
     }
 }

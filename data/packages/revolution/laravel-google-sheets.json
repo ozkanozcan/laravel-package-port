@@ -12,11 +12,13 @@
             "notes": "Equivalent, not a Laravel package. Google's generated client for the Sheets v4 API."
         },
         "rust": {
-            "status": "ported",
-            "name": "google-sheets4",
-            "url": "https://github.com/Byron/google-apis-rs/tree/main/gen/sheets4",
-            "notes": "Equivalent, not a Laravel package. A generated client for the Sheets v4 API.",
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `google-sheets4` is a general-purpose library, not a Laravel package. A generated client for the Sheets v4 API.",
             "alternatives": [
+                {
+                    "name": "google-sheets4",
+                    "url": "https://github.com/Byron/google-apis-rs/tree/main/gen/sheets4"
+                },
                 {
                     "name": "sheets",
                     "url": "https://github.com/oxidecomputer/third-party-api-clients/tree/main/google/sheets"

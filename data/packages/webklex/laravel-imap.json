@@ -12,11 +12,13 @@
             "notes": "Equivalent, not a Laravel package. An IMAP client library."
         },
         "rust": {
-            "status": "ported",
-            "name": "async-imap",
-            "url": "https://github.com/async-email/async-imap",
-            "notes": "Equivalent, not a Laravel package. An async IMAP client that runs on the same Tokio runtime.",
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `async-imap` is a general-purpose library, not a Laravel package. An async IMAP client that runs on the same Tokio runtime.",
             "alternatives": [
+                {
+                    "name": "async-imap",
+                    "url": "https://github.com/async-email/async-imap"
+                },
                 {
                     "name": "imap",
                     "url": "https://github.com/jonhoo/rust-imap"

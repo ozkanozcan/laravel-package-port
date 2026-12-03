@@ -18,6 +18,10 @@
                 {
                     "name": "laracaptcha",
                     "url": "https://github.com/edulazaro/laracaptcha-rust"
+                },
+                {
+                    "name": "laravel-turnstile",
+                    "url": "https://github.com/coderflexx/laravel-turnstile-rs"
                 }
             ]
         }

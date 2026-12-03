@@ -22,11 +22,13 @@
             ]
         },
         "rust": {
-            "status": "ported",
-            "name": "teloxide",
-            "url": "https://github.com/teloxide/teloxide",
-            "notes": "Equivalent, not a Laravel package. For sending Telegram notifications only, see laravel-telegram.",
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `teloxide` is a general-purpose library, not a Laravel package. For sending Telegram notifications only, see laravel-telegram.",
             "alternatives": [
+                {
+                    "name": "teloxide",
+                    "url": "https://github.com/teloxide/teloxide"
+                },
                 {
                     "name": "frankenstein",
                     "url": "https://github.com/ayrat555/frankenstein"
@@ -34,6 +36,10 @@
                 {
                     "name": "laravel-telegram",
                     "url": "https://github.com/ozkanozcan/laravel-telegram-rust"
+                },
+                {
+                    "name": "laravel-telegraph",
+                    "url": "https://github.com/pepperfm/laravel-telegraph"
                 }
             ]
         }

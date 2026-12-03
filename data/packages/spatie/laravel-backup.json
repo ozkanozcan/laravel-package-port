@@ -13,6 +13,7 @@
             "status": "ported",
             "name": "spatie-laravel-backup",
             "url": "https://github.com/spatie/laravel-backup-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "laravel-backup",

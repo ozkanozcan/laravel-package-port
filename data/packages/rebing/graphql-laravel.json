@@ -18,11 +18,13 @@
             ]
         },
         "rust": {
-            "status": "ported",
-            "name": "async-graphql",
-            "url": "https://github.com/async-graphql/async-graphql",
-            "notes": "Equivalent, not a Laravel package. Handlers accept Axum extractors, so `async-graphql-axum` works in a regular handler; wiring up auth and policies is up to you.",
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `async-graphql` is a general-purpose library, not a Laravel package. Handlers accept Axum extractors, so `async-graphql-axum` works in a regular handler; wiring up auth and policies is up to you.",
             "alternatives": [
+                {
+                    "name": "async-graphql",
+                    "url": "https://github.com/async-graphql/async-graphql"
+                },
                 {
                     "name": "juniper",
                     "url": "https://github.com/graphql-rust/juniper"

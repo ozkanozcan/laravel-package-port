@@ -13,10 +13,15 @@
             "status": "ported",
             "name": "laravel-debugbar",
             "url": "https://github.com/barryvdh/rust-laravel-debugbar",
+            "official": true,
             "alternatives": [
                 {
                     "name": "laravel-rust-debugbar",
                     "url": "https://github.com/eznix86/laravel-rust-debugbar"
+                },
+                {
+                    "name": "debugbar-for-laravel-rust",
+                    "url": "https://github.com/swissrust/debugbar-for-laravel-rust"
                 }
             ]
         }

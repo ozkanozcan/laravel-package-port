@@ -13,6 +13,7 @@
             "status": "ported",
             "name": "spatie-laravel-medialibrary",
             "url": "https://github.com/spatie/laravel-medialibrary-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "laravel-medialibrary",

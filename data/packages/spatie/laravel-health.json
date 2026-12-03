@@ -19,6 +19,7 @@
             "status": "ported",
             "name": "spatie-laravel-health",
             "url": "https://github.com/spatie/laravel-health-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "laravel-health",
