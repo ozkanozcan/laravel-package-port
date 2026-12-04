@@ -15,7 +15,7 @@
             "status": "ported",
             "name": "laravel-seed-generator",
             "url": "https://github.com/ozkanozcan/laravel-seed-generator-rust",
-            "notes": "The `iseed` command with iSeed's options (clean, force, max, chunk size, exclude, order by, prerun/postrun, class name prefix/suffix), config, stub and programmatic API. SQLite, PostgreSQL and MySQL."
+            "notes": "Community port of the `iseed` command with the same options, for SQLite, PostgreSQL and MySQL."
         }
     }
 }
