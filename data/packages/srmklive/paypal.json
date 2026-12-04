@@ -21,7 +21,7 @@
             "status": "ported",
             "name": "laravel-paypal-rest",
             "url": "https://github.com/ozkanozcan/laravel-paypal-rest-rust",
-            "notes": "Every API group of the PHP package (orders, payments, subscriptions, plans, products, invoices, payouts, disputes, trackers, partner referrals, identity, reporting, payment tokens, webhooks), cached OAuth tokens, retries, webhook verification with a WebhookEvent event, IPN and a mock client."
+            "notes": "Community port covering orders, payments, subscriptions, invoices, payouts, disputes and webhooks, reading the same `PAYPAL_*` variables."
         }
     }
 }
