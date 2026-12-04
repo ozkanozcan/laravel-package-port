@@ -29,7 +29,7 @@
             "status": "ported",
             "name": "laravel-laratrust",
             "url": "https://github.com/ozkanozcan/laravel-laratrust-rust",
-            "notes": "Roles, permissions and teams with the tables and migration, hasRole, hasPermission and ability checks, attach, detach and sync, middleware, cache, events and a seeder. No admin panel.",
+            "notes": "Roles, permissions and teams with the same checks, tables and options: wildcards, requireAll, cache, middleware, seeder and commands. No admin panel. Beta.",
             "alternatives": [
                 {
                     "name": "spatie-laravel-permission",

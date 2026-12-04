@@ -14,13 +14,27 @@
                 {
                     "name": "github.com/nyaruka/phonenumbers/v2",
                     "url": "https://github.com/nyaruka/phonenumbers"
+                },
+                {
+                    "name": "github.com/orhan17/laravel-phone-go",
+                    "url": "https://github.com/orhan17/laravel-phone-go"
+                },
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-phone",
+                    "url": "https://github.com/bowerbird-si/laravel-go-phone"
                 }
             ]
         },
         "rust": {
             "status": "ported",
             "name": "laravel-phone-rust",
-            "url": "https://github.com/mischasigtermans/laravel-phone-rust"
+            "url": "https://github.com/mischasigtermans/laravel-phone-rust",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-phone",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-phone"
+                }
+            ]
         }
     }
 }
