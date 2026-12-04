@@ -15,7 +15,7 @@
             "status": "ported",
             "name": "laravel-query-cache",
             "url": "https://github.com/ozkanozcan/laravel-query-cache-rust",
-            "notes": "Cached query results with cacheFor, cacheForever, tags, prefix, store choice, flush methods and automatic flush on model events."
+            "notes": "cache_for, tags, prefixes and automatic flushing on model writes."
         }
     }
 }
