@@ -7,9 +7,15 @@
     "ports": {
         "go": {
             "status": "ported",
-            "name": "github.com/nyaruka/phonenumbers/v2",
-            "url": "https://github.com/nyaruka/phonenumbers",
-            "notes": "Equivalent, not a Laravel package. A Go port of libphonenumber; wrap it in a custom validation rule."
+            "name": "github.com/f4llenz/laravel-phone-go",
+            "url": "https://github.com/f4llenz/laravel-phone-go",
+            "notes": "Community port with a validation rule, E.164 normalisation and a model field type, built on nyaruka/phonenumbers.",
+            "alternatives": [
+                {
+                    "name": "github.com/nyaruka/phonenumbers/v2",
+                    "url": "https://github.com/nyaruka/phonenumbers"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

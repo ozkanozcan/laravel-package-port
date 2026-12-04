@@ -6,16 +6,30 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/microcosm-cc/bluemonday",
-            "url": "https://github.com/microcosm-cc/bluemonday",
-            "notes": "Equivalent, not a Laravel package. An allowlist HTML sanitizer."
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/microcosm-cc/bluemonday` is a general-purpose library, not a Laravel package. An allowlist HTML sanitizer.",
+            "alternatives": [
+                {
+                    "name": "github.com/microcosm-cc/bluemonday",
+                    "url": "https://github.com/microcosm-cc/bluemonday"
+                },
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/purifier",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/purifier"
+                }
+            ]
         },
         "rust": {
             "status": "ported",
             "name": "laravel-purifier",
             "url": "https://github.com/ozkanozcan/laravel-purifier-rust",
-            "notes": "Equivalent package, not a direct port."
+            "notes": "Equivalent package, not a direct port.",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-html-sanitizer",
+                    "url": "https://github.com/jeffersongoncalves/laravel-rust-html-sanitizer"
+                }
+            ]
         }
     }
 }

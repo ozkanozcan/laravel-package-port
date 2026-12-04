@@ -6,11 +6,16 @@
   "first_party": false,
   "ports": {
     "go": {
-      "status": "built-in",
-      "name": "laravel-go",
-      "url": "https://github.com/laravel/go-framework",
-      "notes": "The Vite docs show a middleware that sets a nonce-based Content-Security-Policy, and Vite tags and `cspNonce` in views carry the nonce. There are no policy presets or reporting helpers.",
+      "status": "ported",
+      "name": "github.com/spatie/laravel-csp-go",
+      "url": "https://github.com/spatie/laravel-csp-go",
+      "official": true,
+      "notes": "Spatie's official Go port.",
       "alternatives": [
+        {
+          "name": "laravel-go",
+          "url": "https://github.com/laravel/go-framework"
+        },
         {
           "name": "github.com/jeffersongoncalves/laravel-go-security-headers",
           "url": "https://github.com/jeffersongoncalves/laravel-go-security-headers"
@@ -19,8 +24,19 @@
     },
     "rust": {
       "status": "ported",
-      "name": "laravel-csp",
-      "url": "https://github.com/rivervo/laravel-csp"
+      "name": "spatie-laravel-csp",
+      "url": "https://github.com/spatie/laravel-csp-rust",
+      "official": true,
+      "alternatives": [
+        {
+          "name": "laravel-csp",
+          "url": "https://github.com/rivervo/laravel-csp"
+        },
+        {
+          "name": "laravel-rust-security-headers",
+          "url": "https://github.com/jeffersongoncalves/laravel-rust-security-headers"
+        }
+      ]
     }
   }
 }

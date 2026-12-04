@@ -7,10 +7,14 @@
     "ports": {
         "go": {
             "status": "ported",
-            "name": "github.com/modelcontextprotocol/go-sdk",
-            "url": "https://github.com/modelcontextprotocol/go-sdk",
-            "notes": "Equivalent, not a Laravel package. The official MCP Go SDK; its streamable HTTP handler is a standard `http.Handler`, so it mounts with `route.Handle`.",
+            "name": "laravel-go-mcp",
+            "url": "https://github.com/itsmirik/laravel-go-mcp",
+            "notes": "Community port, in beta. Built on the official MCP Go SDK.",
             "alternatives": [
+                {
+                    "name": "github.com/modelcontextprotocol/go-sdk",
+                    "url": "https://github.com/modelcontextprotocol/go-sdk"
+                },
                 {
                     "name": "github.com/mark3labs/mcp-go",
                     "url": "https://github.com/mark3labs/mcp-go"
@@ -20,7 +24,17 @@
         "rust": {
             "status": "ported",
             "name": "laravel-mcp",
-            "url": "https://github.com/rivervo/laravel-mcp"
+            "url": "https://github.com/rivervo/laravel-mcp",
+            "alternatives": [
+                {
+                    "name": "mcp-for-laravel-rust",
+                    "url": "https://github.com/swissrust/mcp-for-laravel-rust"
+                },
+                {
+                    "name": "laravel-rust-mcp-oauth",
+                    "url": "https://github.com/kitze/laravel-rust-mcp-oauth"
+                }
+            ]
         }
     }
 }

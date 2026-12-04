@@ -6,13 +6,17 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet. Scheduler events are built in, so you can log or report task runs yourself."
+            "status": "ported",
+            "name": "github.com/spatie/laravel-schedule-monitor-go",
+            "url": "https://github.com/spatie/laravel-schedule-monitor-go",
+            "official": true,
+            "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-schedule-monitor",
             "url": "https://github.com/spatie/laravel-schedule-monitor-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "laravel-schedule-monitor",

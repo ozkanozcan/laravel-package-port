@@ -6,13 +6,17 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "not-applicable",
-            "notes": "Go's `crypto/tls` and `crypto/x509` fetch a site's certificate and read its issuer, domains and expiry directly."
+            "status": "ported",
+            "name": "github.com/spatie/ssl-certificate-go",
+            "url": "https://github.com/spatie/ssl-certificate-go",
+            "official": true,
+            "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",
             "name": "spatie-ssl-certificate",
-            "url": "https://github.com/spatie/ssl-certificate-rust"
+            "url": "https://github.com/spatie/ssl-certificate-rust",
+            "official": true
         }
     }
 }

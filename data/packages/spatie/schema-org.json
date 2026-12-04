@@ -6,13 +6,23 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "Partly covered: `head/jsonld` has types for Article, Product, Organization and a few more, but not the full schema.org vocabulary."
+            "status": "ported",
+            "name": "github.com/spatie/schema-org-go",
+            "url": "https://github.com/spatie/schema-org-go",
+            "official": true,
+            "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",
             "name": "spatie-schema-org",
-            "url": "https://github.com/spatie/schema-org-rust"
+            "url": "https://github.com/spatie/schema-org-rust",
+            "official": true,
+            "alternatives": [
+                {
+                    "name": "json-ld-for-laravel-rust",
+                    "url": "https://github.com/swissrust/json-ld-for-laravel-rust"
+                }
+            ]
         }
     }
 }

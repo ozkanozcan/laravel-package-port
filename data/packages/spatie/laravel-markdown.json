@@ -7,14 +7,28 @@
     "ports": {
         "go": {
             "status": "ported",
-            "name": "github.com/yuin/goldmark/v2",
-            "url": "https://github.com/yuin/goldmark",
-            "notes": "Equivalent, not a Laravel package. A CommonMark parser with extensions."
+            "name": "github.com/spatie/laravel-markdown-go",
+            "url": "https://github.com/spatie/laravel-markdown-go",
+            "official": true,
+            "notes": "Spatie's official Go port.",
+            "alternatives": [
+                {
+                    "name": "github.com/yuin/goldmark/v2",
+                    "url": "https://github.com/yuin/goldmark"
+                }
+            ]
         },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-markdown",
-            "url": "https://github.com/spatie/laravel-markdown-rust"
+            "url": "https://github.com/spatie/laravel-markdown-rust",
+            "official": true,
+            "alternatives": [
+                {
+                    "name": "laravel-rust-markdown",
+                    "url": "https://github.com/jeffersongoncalves/laravel-rust-markdown"
+                }
+            ]
         }
     }
 }

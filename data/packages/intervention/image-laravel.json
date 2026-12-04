@@ -7,10 +7,13 @@
     "ports": {
         "go": {
             "status": "ported",
-            "name": "github.com/davidbyttow/govips/v2",
-            "url": "https://github.com/davidbyttow/govips",
-            "notes": "Equivalent, not a Laravel package. Fast image processing through libvips, which must be installed.",
+            "name": "github.com/WendellAdriel/laravel-go-image",
+            "url": "https://github.com/WendellAdriel/laravel-go-image",
             "alternatives": [
+                {
+                    "name": "github.com/davidbyttow/govips/v2",
+                    "url": "https://github.com/davidbyttow/govips"
+                },
                 {
                     "name": "github.com/h2non/bimg",
                     "url": "https://github.com/h2non/bimg"
