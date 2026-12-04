@@ -7,9 +7,14 @@
     "ports": {
         "go": {
             "status": "ported",
-            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/trend",
-            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/trend",
-            "notes": "Per minute to per year; count, sum, average, min and max; empty periods filled with 0; SQLite, PostgreSQL and MySQL."
+            "name": "github.com/orhan17/laravel-trend-go",
+            "url": "https://github.com/orhan17/laravel-trend-go",
+            "alternatives": [
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/trend",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/trend"
+                }
+            ]
         },
         "rust": {
             "status": "ported",
