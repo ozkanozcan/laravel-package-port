@@ -21,7 +21,7 @@
             "status": "ported",
             "name": "laravel-mollie",
             "url": "https://github.com/ozkanozcan/laravel-mollie-rust",
-            "notes": "Mollie API client (payments, refunds, captures, customers, mandates, subscriptions, orders, methods, settlements and more), webhook signature validation and handler, Mollie Connect and a mock client.",
+            "notes": "Ports both the Laravel layer and the Mollie API client: payments, refunds, customers, mandates, subscriptions, orders, settlements, signed webhooks and Mollie Connect OAuth. Beta.",
             "alternatives": [
                 {
                     "name": "mollie-rs",
