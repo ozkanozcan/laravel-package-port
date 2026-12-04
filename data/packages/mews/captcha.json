@@ -12,6 +12,10 @@
             "notes": "Image captcha with the default, flat, mini, inverse and math presets, session and API modes, view helpers and validation rules, next to reCAPTCHA, hCaptcha and Turnstile.",
             "alternatives": [
                 {
+                    "name": "github.com/bowerbird-si/laravel-go-captcha",
+                    "url": "https://github.com/bowerbird-si/laravel-go-captcha"
+                },
+                {
                     "name": "github.com/mojocn/base64Captcha",
                     "url": "https://github.com/mojocn/base64Captcha"
                 }
@@ -23,6 +27,10 @@
             "url": "https://github.com/ozkanozcan/laravel-captcha-rust",
             "notes": "Image captcha with the default, flat, mini, inverse and math presets, session and API modes, captcha_img and captcha_src helpers and validation rules, next to reCAPTCHA, hCaptcha and Turnstile.",
             "alternatives": [
+                {
+                    "name": "laravel-rust-captcha",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-captcha"
+                },
                 {
                     "name": "captcha",
                     "url": "https://github.com/daniel-e/captcha"
