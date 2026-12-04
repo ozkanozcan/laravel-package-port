@@ -26,7 +26,17 @@
         "rust": {
             "status": "ported",
             "name": "laravel-ai",
-            "url": "https://github.com/rivervo/laravel-ai"
+            "url": "https://github.com/rivervo/laravel-ai",
+            "alternatives": [
+                {
+                    "name": "laravel-ai-rs",
+                    "url": "https://github.com/carrot-on-the-horse/laravel-ai-rs"
+                },
+                {
+                    "name": "laravel-ai-sdk",
+                    "url": "https://github.com/gianargamosa/laravel-ai-sdk"
+                }
+            ]
         }
     }
 }

@@ -15,7 +15,7 @@
             "status": "ported",
             "name": "laravel-trend",
             "url": "https://github.com/ozkanozcan/laravel-trend-rust",
-            "notes": "Per minute, hour, day, week, month and year; count, sum, average, min and max; empty periods filled with 0; SQLite, PostgreSQL and MySQL."
+            "notes": "Community port with the same API, aggregates and period labels, filling empty periods with 0."
         }
     }
 }
