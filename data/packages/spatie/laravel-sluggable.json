@@ -7,19 +7,29 @@
     "ports": {
         "go": {
             "status": "ported",
-            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/slug",
-            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/slug",
-            "notes": "Equivalent package, not a direct port. Part of the OzSuite collection."
+            "name": "github.com/spatie/laravel-sluggable-go",
+            "url": "https://github.com/spatie/laravel-sluggable-go",
+            "official": true,
+            "alternatives": [
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/slug",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/slug"
+                }
+            ]
         },
         "rust": {
             "status": "ported",
-            "name": "laravel-slug",
-            "url": "https://github.com/ozkanozcan/laravel-slug-rust",
-            "notes": "Spatie-style `HasSlug` and `SlugOptions` in `laravel_slug::spatie`, with every option plus self-healing route keys. No translatable slugs, since Laravel for Rust has no translations layer yet.",
+            "name": "spatie-laravel-sluggable",
+            "url": "https://github.com/spatie/laravel-sluggable-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "laravel-sluggable",
                     "url": "https://github.com/rivervo/laravel-sluggable"
+                },
+                {
+                    "name": "laravel-slug",
+                    "url": "https://github.com/ozkanozcan/laravel-slug-rust"
                 }
             ]
         }
