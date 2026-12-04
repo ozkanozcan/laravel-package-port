@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/mojocn/base64Captcha` is a general-purpose library, not a Laravel package. Generates image CAPTCHAs; keeping the answer in the session is up to you.",
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/captcha",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/captcha",
+            "notes": "Image captcha with the default, flat, mini, inverse and math presets, session and API modes, view helpers and validation rules, next to reCAPTCHA, hCaptcha and Turnstile.",
             "alternatives": [
                 {
                     "name": "github.com/mojocn/base64Captcha",
@@ -16,16 +18,14 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `captcha` is a general-purpose library, not a Laravel package. Generates image CAPTCHAs; keeping the answer in the session is up to you. For Turnstile or reCAPTCHA, see laravel-captcha.",
+            "status": "ported",
+            "name": "laravel-captcha",
+            "url": "https://github.com/ozkanozcan/laravel-captcha-rust",
+            "notes": "Image captcha with the default, flat, mini, inverse and math presets, session and API modes, captcha_img and captcha_src helpers and validation rules, next to reCAPTCHA, hCaptcha and Turnstile.",
             "alternatives": [
                 {
                     "name": "captcha",
                     "url": "https://github.com/daniel-e/captcha"
-                },
-                {
-                    "name": "laravel-captcha",
-                    "url": "https://github.com/ozkanozcan/laravel-captcha-rust"
                 }
             ]
         }
