@@ -9,7 +9,13 @@
             "status": "ported",
             "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/disposableemail",
             "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/disposableemail",
-            "notes": "The `indisposable` rule with a bundled domain list, cache, whitelist, subdomain and MX checks, and the `disposable:update` command."
+            "notes": "The `indisposable` rule with a bundled domain list, cache, whitelist, subdomain and MX checks, and the `disposable:update` command.",
+            "alternatives": [
+                {
+                    "name": "github.com/AfterShip/email-verifier",
+                    "url": "https://github.com/AfterShip/email-verifier"
+                }
+            ]
         },
         "rust": {
             "status": "ported",
