@@ -7,13 +7,16 @@
     "ports": {
         "go": {
             "status": "ported",
-            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/fastexcel",
-            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/fastexcel",
-            "notes": "Streaming import and export of xlsx and csv from slices, structs and iterators, with sheets, header options, styles, a download response and upload import.",
+            "name": "github.com/orhan17/laravel-fast-excel-go",
+            "url": "https://github.com/orhan17/laravel-fast-excel-go",
             "alternatives": [
                 {
                     "name": "github.com/xuri/excelize/v2",
                     "url": "https://github.com/qax-os/excelize"
+                },
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/fastexcel",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/fastexcel"
                 }
             ]
         },
