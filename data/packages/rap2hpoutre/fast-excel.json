@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/xuri/excelize/v2` is a general-purpose library, not a Laravel package. Reads and writes Excel files; Go's `encoding/csv` covers CSV.",
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/fastexcel",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/fastexcel",
+            "notes": "Streaming import and export of xlsx and csv from slices, structs and iterators, with sheets, header options, styles, a download response and upload import.",
             "alternatives": [
                 {
                     "name": "github.com/xuri/excelize/v2",
