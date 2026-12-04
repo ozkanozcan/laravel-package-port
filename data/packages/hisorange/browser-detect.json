@@ -21,7 +21,7 @@
             "status": "ported",
             "name": "laravel-browser-detect",
             "url": "https://github.com/ozkanozcan/laravel-browser-detect-rust",
-            "notes": "Browser, platform, engine and device results with version parts, isMobile/isTablet/isDesktop/isBot/isInApp flags, a request extractor and middleware, and view functions. Family names follow uap-core.",
+            "notes": "Browser, platform, engine and device detection with MiniJinja view functions.",
             "alternatives": [
                 {
                     "name": "laravel-user-agent-rust",
