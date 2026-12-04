@@ -15,7 +15,7 @@
             "status": "ported",
             "name": "laravel-column-sortable",
             "url": "https://github.com/ozkanozcan/laravel-column-sortable-rust",
-            "notes": "Sortable queries with allowlisted columns, relation columns, aliases, default sort, and a sortable link helper with configurable icons.",
+            "notes": "Allowlisted column and relation sorting, default sorts and sortable header links.",
             "alternatives": [
                 {
                     "name": "spatie-laravel-query-builder",
