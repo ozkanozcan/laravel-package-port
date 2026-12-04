@@ -15,7 +15,7 @@
             "status": "ported",
             "name": "laravel-model-filter",
             "url": "https://github.com/ozkanozcan/laravel-model-filter-rust",
-            "notes": "ModelFilter types that map input keys to methods, the filter scope, setup, relation filters, blacklist, id suffix dropping, filtered pagination and the model:filter generator.",
+            "notes": "Model filters, relation filters and a model:filter generator.",
             "alternatives": [
                 {
                     "name": "spatie-laravel-query-builder",
