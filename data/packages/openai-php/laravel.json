@@ -21,7 +21,7 @@
             "status": "ported",
             "name": "laravel-openai",
             "url": "https://github.com/ozkanozcan/laravel-openai-rust",
-            "notes": "OpenAI API client with responses, chat, embeddings, images, audio, files, fine-tuning, batches, assistants, threads and vector stores, streaming, config and a fake with assertions.",
+            "notes": "Full OpenAI API client with streaming and a test fake.",
             "alternatives": [
                 {
                     "name": "async-openai",
