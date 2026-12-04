@@ -7,13 +7,16 @@
     "ports": {
         "go": {
             "status": "ported",
-            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/agent",
-            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/agent",
-            "notes": "Browser, platform, device, version, robot and language detection with the isMobile/isTablet/isDesktop helpers, a request middleware and template functions. Its rule lists are shorter than Mobile Detect's.",
+            "name": "github.com/orhan17/laravel-agent-go",
+            "url": "https://github.com/orhan17/laravel-agent-go",
             "alternatives": [
                 {
                     "name": "github.com/ua-parser/uap-go",
                     "url": "https://github.com/ua-parser/uap-go"
+                },
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/agent",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/agent"
                 }
             ]
         },
