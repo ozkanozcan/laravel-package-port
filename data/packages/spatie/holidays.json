@@ -7,13 +7,22 @@
     "ports": {
         "go": {
             "status": "ported",
-            "name": "github.com/rickar/cal/v2",
-            "url": "https://github.com/rickar/cal",
-            "notes": "Equivalent, not a Laravel package. Holiday calendars for many countries.",
+            "name": "github.com/spatie/holidays-go",
+            "url": "https://github.com/spatie/holidays-go",
+            "official": true,
+            "notes": "Spatie's official Go port.",
             "alternatives": [
+                {
+                    "name": "github.com/rickar/cal/v2",
+                    "url": "https://github.com/rickar/cal"
+                },
                 {
                     "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/holidays",
                     "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/holidays"
+                },
+                {
+                    "name": "github.com/jeffersongoncalves/laravel-go-brazil-holidays",
+                    "url": "https://github.com/jeffersongoncalves/laravel-go-brazil-holidays"
                 }
             ]
         },

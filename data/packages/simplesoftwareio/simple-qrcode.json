@@ -14,6 +14,10 @@
                 {
                     "name": "github.com/yeqown/go-qrcode/v2",
                     "url": "https://github.com/yeqown/go-qrcode"
+                },
+                {
+                    "name": "github.com/Linkxtr/laravel-qrcode-go",
+                    "url": "https://github.com/Linkxtr/laravel-qrcode-go"
                 }
             ]
         },

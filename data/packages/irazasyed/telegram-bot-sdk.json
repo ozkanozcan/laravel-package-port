@@ -6,18 +6,20 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/go-telegram/bot",
-            "url": "https://github.com/go-telegram/bot",
-            "notes": "Equivalent, not a Laravel package. A Telegram Bot API client with webhook support.",
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/go-telegram/bot` is a general-purpose library, not a Laravel package. A Telegram Bot API client with webhook support. laravel-telegraph-go is a Laravel for Go bot integration inspired by defstudio/telegraph; equivalent package, not a direct port.",
             "alternatives": [
+                {
+                    "name": "github.com/go-telegram/bot",
+                    "url": "https://github.com/go-telegram/bot"
+                },
                 {
                     "name": "github.com/mymmrac/telego",
                     "url": "https://github.com/mymmrac/telego"
                 },
                 {
-                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/telegram",
-                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/telegram"
+                    "name": "github.com/pepperfm/laravel-telegraph-go",
+                    "url": "https://github.com/pepperfm/laravel-telegraph-go"
                 }
             ]
         },
