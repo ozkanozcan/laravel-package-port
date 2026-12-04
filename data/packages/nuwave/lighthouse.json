@@ -19,7 +19,7 @@
             "status": "in-progress",
             "name": "laravel-lighthouse",
             "url": "https://github.com/ozkanozcan/laravel-lighthouse-rust",
-            "notes": "0.1.0: SDL-first schema with 58 of Lighthouse's directives (queries, pagination, mutations, relations, auth, validation), batching and the print/validate commands. Morph, through-relations, soft deletes, subscriptions and caching are still to come.",
+            "notes": "Community port of the SDL-first server with Lighthouse directive names. 58 of 98 directives so far; no subscriptions, file uploads, polymorphic relations or soft deletes yet.",
             "alternatives": [
                 {
                     "name": "laravel-rust-graphql",
