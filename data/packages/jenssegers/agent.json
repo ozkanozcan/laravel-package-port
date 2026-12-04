@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/ua-parser/uap-go` is a general-purpose library, not a Laravel package. The Go implementation of ua-parser, for browser, OS and device detection.",
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/agent",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/agent",
+            "notes": "Browser, platform, device, version, robot and language detection with the isMobile/isTablet/isDesktop helpers, a request middleware and template functions. Its rule lists are shorter than Mobile Detect's.",
             "alternatives": [
                 {
                     "name": "github.com/ua-parser/uap-go",
