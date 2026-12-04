@@ -9,7 +9,13 @@
             "status": "ported",
             "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/localization",
             "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/localization",
-            "notes": "Locale URL prefixes with a hidden default locale, per-locale route registration, translated route segments, the redirect, session and cookie middlewares, language negotiation and selector helpers. No ViewPath middleware."
+            "notes": "Locale URL prefixes with a hidden default locale, per-locale route registration, translated route segments, the redirect, session and cookie middlewares, language negotiation and selector helpers. No ViewPath middleware.",
+            "alternatives": [
+                {
+                    "name": "github.com/nicksnyder/go-i18n",
+                    "url": "https://github.com/nicksnyder/go-i18n"
+                }
+            ]
         },
         "rust": {
             "status": "ported",
