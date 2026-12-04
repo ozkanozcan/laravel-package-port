@@ -20,7 +20,7 @@
             "status": "ported",
             "name": "laravel-google2fa",
             "url": "https://github.com/ozkanozcan/laravel-google2fa-rust",
-            "notes": "TOTP and HOTP with windows and replay protection, the OTP middleware (session and stateless), session lifetime and keep-alive, the OTP view, events, and optional inline QR codes.",
+            "notes": "TOTP/HOTP, QR codes and OTP middleware.",
             "alternatives": [
                 {
                     "name": "laravel-two-factor-rust",
