@@ -15,7 +15,7 @@
             "status": "ported",
             "name": "laravel-migration-generator",
             "url": "https://github.com/ozkanozcan/laravel-migration-generator-rust",
-            "notes": "`migrate:generate` for SQLite, PostgreSQL, MySQL and MariaDB: columns, indexes, foreign keys, views and procedures, with the PHP options. No SQL Server; migrations are forward-only because Laravel for Rust has no `down()`."
+            "notes": "Community port of `migrate:generate` for SQLite, PostgreSQL and MySQL/MariaDB, with the same options and filename patterns."
         }
     }
 }
