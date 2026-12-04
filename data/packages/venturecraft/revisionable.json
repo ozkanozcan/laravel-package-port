@@ -15,7 +15,7 @@
             "status": "ported",
             "name": "laravel-revisionable",
             "url": "https://github.com/ozkanozcan/laravel-revisionable-rust",
-            "notes": "Revisions on update, create and delete with keep and dont-keep fields, a history limit with cleanup, user id, field formatters, identifiable names and history accessors.",
+            "notes": "Revision history with keep lists, history limits and formatters.",
             "alternatives": [
                 {
                     "name": "laravel-auditing",
