@@ -29,7 +29,7 @@
             "status": "ported",
             "name": "laravel-bouncer",
             "url": "https://github.com/ozkanozcan/laravel-bouncer-rust",
-            "notes": "Abilities and roles with the fluent allow, disallow, forbid, assign and retract API, model-scoped abilities, ownership, tenant scopes, cache, a gate, migrations and middleware.",
+            "notes": "Fluent allow/forbid/assign API, model-scoped abilities, ownership, multi-tenancy scopes, caching and gate checks. Beta.",
             "alternatives": [
                 {
                     "name": "spatie-laravel-permission",
