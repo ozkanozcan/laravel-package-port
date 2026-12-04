@@ -9,7 +9,13 @@
             "status": "ported",
             "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/xssprotection",
             "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/xssprotection",
-            "notes": "Middleware that cleans query, form and JSON input, with skip rules, replace or terminate on malicious input and a MaliciousInputFound event. File uploads are rejected instead of nulled."
+            "notes": "Middleware that cleans query, form and JSON input, with skip rules, replace or terminate on malicious input and a MaliciousInputFound event. File uploads are rejected instead of nulled.",
+            "alternatives": [
+                {
+                    "name": "github.com/microcosm-cc/bluemonday",
+                    "url": "https://github.com/microcosm-cc/bluemonday"
+                }
+            ]
         },
         "rust": {
             "status": "ported",
