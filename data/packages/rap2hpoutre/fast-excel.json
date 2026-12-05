@@ -22,10 +22,14 @@
         },
         "rust": {
             "status": "ported",
-            "name": "laravel-fast-excel",
-            "url": "https://github.com/jfatr/laravel-fast-excel-rs",
-            "notes": "Streaming XLSX, ODS and CSV export and import, several sheets, styles and downloads. spatie-simple-excel ports spatie/simple-excel, a different package.",
+            "name": "laravel-fastexcel",
+            "url": "https://github.com/ozkanozcan/laravel-fast-excel-rust",
+            "notes": "Port of the package: export and import of XLSX, CSV and ODS with row mapping, several sheets, header and start row options, styles, column formats and widths, lazy import, a constant-memory exporter and a download response. No Eloquent query sources, and ODS files are written without cell styles.",
             "alternatives": [
+                {
+                    "name": "laravel-fast-excel",
+                    "url": "https://github.com/jfatr/laravel-fast-excel-rs"
+                },
                 {
                     "name": "spatie-simple-excel",
                     "url": "https://github.com/spatie/simple-excel-rust"
